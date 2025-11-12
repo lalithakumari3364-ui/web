@@ -1,0 +1,27 @@
+{
+  "name": "live-stream-server",
+  "version": "1.0.0",
+  "description": "Node.js Express server with MongoDB, JWT authentication, and bcrypt security.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "crypto": "^1.0.1",
+    "dotenv": "^16.6.1",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^6.5.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=12.22.9"
+  },
+  "author": "Your Name",
+  "license": "MIT"
+}

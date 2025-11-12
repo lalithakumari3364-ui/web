@@ -1,0 +1,4 @@
+{"timestamp":"2025-11-12T04:29:09.364Z","level":"INFO","message":"✅ CORS middleware initialized","allowedOrigins":["http://localhost:3000","http://127.0.0.1:8080","http://localhost:8080","https://www.latestnews24x7.com","https://latestnews24x7.com","http://www.latestnews24x7.com","http://latestnews24x7.com"]}
+{"timestamp":"2025-11-12T04:29:10.815Z","level":"SUCCESS","message":"Connected to MongoDB","database":"biggbosstelugus"}
+{"timestamp":"2025-11-12T04:29:10.826Z","level":"SUCCESS","message":"Server started successfully","port":3001,"environment":"development","encryption":"AES-256-GCM","database":"MongoDB","logsDirectory":"D:\\LatestNews24x7\\LN Tools\\chatapp\\server\\logs","basePath":"/backend2/api"}
+{"timestamp":"2025-11-12T04:29:17.026Z","level":"WARN","message":"Server shutdown initiated"}
